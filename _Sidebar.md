@@ -7,7 +7,7 @@
 
 # 宗教
 
-# 怪物 & Boss 信息
+# 怪物 & Boss
 ## Boss 图鉴
 - [难以名状的幽邃](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss#%E9%9A%BE%E4%BB%A5%E5%90%8D%E7%8A%B6%E7%9A%84%E5%B9%BD%E9%82%83--unspeakable-deep)
 - [沉浸骑士](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss#%E6%B2%89%E6%B5%B8%E9%AA%91%E5%A3%AB--the-sodden-knight)
