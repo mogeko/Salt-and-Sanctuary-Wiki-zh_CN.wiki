@@ -6,6 +6,13 @@
 # 职业
 
 # 宗教
+- [三贤教 The Three](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E4%B8%89%E8%B4%A4%E6%95%99--the-three)
+- [黛瓦拉之光 Devara`s Light](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E9%BB%9B%E7%93%A6%E6%8B%89%E4%B9%8B%E5%85%89--devaras-light)
+- [铁教 The Iron Ones](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E9%93%81%E6%95%99--the-iron-ones)
+- [岩石之根](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E5%B2%A9%E7%9F%B3%E4%B9%8B%E6%A0%B9--the-stone-roots)
+- [焰与苍穹的守护者](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E7%84%B0%E4%B8%8E%E8%8B%8D%E7%A9%B9%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85--the-keepers-of-fire-and-sky)
+- [拜金教](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E6%8B%9C%E9%87%91%E6%95%99--the-house-of-splendor)
+- [背叛教](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E8%83%8C%E5%8F%9B%E6%95%99--the-order-of-the-betrayer)
 
 # 怪物 & Boss
 ## Boss 图鉴
