@@ -13,7 +13,7 @@
 
 当主角听到喊杀声时，攻船的海盗已经打进底舱，护卫和水手几乎全灭。
 
-![Background](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Home/image/home_2.png)
+![Background](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Home/image/home_2.jpg)
 
 好不容易清理舱内敌人，来到甲板，却发现灾祸远未结束——船只正受到「难以名状的幽邃」(Unspeakable Deep)，一种「海怪」(Kraekan, 克拉肯) 的袭击。
 
