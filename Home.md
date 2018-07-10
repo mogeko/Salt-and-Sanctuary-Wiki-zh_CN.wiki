@@ -15,7 +15,7 @@
 
 ![Background](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Home/image/home_2.jpg)
 
-好不容易清理舱内敌人，来到甲板，却发现灾祸远未结束——船只正受到「难以名状的幽邃」(Unspeakable Deep)，一种「海怪」(Kraekan, 克拉肯) 的袭击。
+好不容易清理舱内敌人，来到甲板，却发现灾祸远未结束——船只正受到[「难以名状的幽邃」(Unspeakable Deep)](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss#%E9%9A%BE%E4%BB%A5%E5%90%8D%E7%8A%B6%E7%9A%84%E5%B9%BD%E9%82%83--unspeakable-deep)，一种「海怪」(Kraekan, 克拉肯) 的袭击。
 
 无论主角如何挣扎，被折腾得千疮百孔的船体最终还是在惊涛骇浪中沉没。(剧情杀)
 
