@@ -14,8 +14,7 @@
 - [拜金教](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E6%8B%9C%E9%87%91%E6%95%99--the-house-of-splendor)
 - [背叛教](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E8%83%8C%E5%8F%9B%E6%95%99--the-order-of-the-betrayer)
 
-# 怪物 & Boss
-## Boss 图鉴
+# Boss
 - [难以名状的幽邃](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss#%E9%9A%BE%E4%BB%A5%E5%90%8D%E7%8A%B6%E7%9A%84%E5%B9%BD%E9%82%83--unspeakable-deep)
 - [沉浸骑士](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss#%E6%B2%89%E6%B5%B8%E9%AA%91%E5%A3%AB--the-sodden-knight)
 - [微笑女皇](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss#%E5%BE%AE%E7%AC%91%E5%A5%B3%E7%9A%87-the-queen-of-smiles)
@@ -45,4 +44,4 @@
   - [被遗忘的判官](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss#%E8%A2%AB%E9%81%97%E5%BF%98%E7%9A%84%E5%88%A4%E5%AE%98--the-forgotten-judge)
 - [无名之神](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss#%E6%97%A0%E5%90%8D%E4%B9%8B%E7%A5%9E--the-nameless-go)
 
-## 怪物图鉴
+# 怪物
