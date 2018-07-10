@@ -3,8 +3,8 @@ Boss
 难以名状的幽邃  Unspeakable Deep
 ---------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_unspeakable_deep_small.jpg
-
++---------------------------------------------------------+
+| |Unspeakable Deep|                                      |
 +----------+----------------------------------------------+
 | 血量     | 250                                          |
 +----------+----------------------------------------------+
@@ -36,7 +36,8 @@ Boss
 沉浸骑士  The Sodden Knight
 ---------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_sodden_knight_small.jpg
++---------------------------------------------------------+
+| |The Sodden Knight|                                     |
 +----------+----------------------------------------------+
 | 血量     | 250                                          |
 +----------+----------------------------------------------+
@@ -63,12 +64,12 @@ Boss
 |          | 沉浸骑士的遗灰 (The Sodden Knight's Ashes)   |
 +----------+----------------------------------------------+
 
+
 微笑女皇 The Queen of Smiles
 ----------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_queen_of_smiles_small.jpg
-
-
++---------------------------------------------------------+
+| |The Queen of Smiles|                                   |
 +----------+----------------------------------------------+
 | 血量     | 600                                          |
 +----------+----------------------------------------------+
@@ -93,11 +94,12 @@ Boss
 |          | 微笑女皇的耳朵 (The Queen of Smiles' Ear)    |
 +----------+----------------------------------------------+
 
+
 癫狂的炼金术师  The Mad Alchemist
 ----------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_mad_alchemist_small.jpg
-
++-------------------------------------------------------------+
+| |The Mad Alchemist|                                         |
 +----------+--------------------------------------------------+
 | 血量     | 500                                              |
 +----------+--------------------------------------------------+
@@ -125,8 +127,8 @@ Boss
 科拉肯独眼巨怪 Kraekan Cyclops
 -------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/kraekan_cyclops_small.jpg
-
++---------------------------------------------------------+
+| |Kraekan Cyclops|                                       |
 +----------+----------------------------------------------+
 | 血量     | 800                                          |
 +----------+----------------------------------------------+
@@ -156,8 +158,8 @@ Boss
 虚假小丑  The False Jester
 ----------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_false_jester_small.jpg
-
++-------------------------------------------------------------+
+| |The False Jester|                                          |
 +----------+--------------------------------------------------+
 | 血量     | 750                                              |
 +----------+--------------------------------------------------+
@@ -185,8 +187,8 @@ Boss
 克拉肯亚龙  Kraekan Wyrm
 -------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/kraekan_wyrm_small.jpg
-
++-------------------------------------------------------------+
+| |Kraekan Wyrm|                                              |
 +----------+--------------------------------------------------+
 | 血量     | 1000                                             |
 +----------+--------------------------------------------------+
@@ -214,8 +216,8 @@ Boss
 树人  The Tree of Men
 -----------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_tree_of_men_small.jpg
-
++-------------------------------------------------------------+
+| |The Tree of Men|                                           |
 +----------+--------------------------------------------------+
 | 血量     | 1200                                             |
 +----------+--------------------------------------------------+
@@ -243,8 +245,8 @@ Boss
 空皮囊  The Disemboweled Husk
 ----------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/disemboweled_husk_small.jpg
-
++-------------------------------------------------------------+
+| |The Disemboweled Husk|                                     |
 +----------+--------------------------------------------------+
 | 血量     | 1500                                             |
 +----------+--------------------------------------------------+
@@ -274,8 +276,8 @@ Boss
 奇秽极臭  That Stench Most Foul
 ---------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/that_stench_most_foul_small.jpg
-
++----------+--------------------------------------------------+
+| |That Stench Most Foul|                                     |
 +----------+--------------------------------------------------+
 | 血量     | 1600                                             |
 +----------+--------------------------------------------------+
@@ -303,8 +305,8 @@ Boss
 第三只羔羊  The Third Lamb
 ---------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_third_lamb_small.jpg
-
++-------------------------------------------------------------+
+| |The Third Lamb|                                            |
 +----------+--------------------------------------------------+
 | 血量     | 2500                                             |
 +----------+--------------------------------------------------+
@@ -332,8 +334,8 @@ Boss
 冷血判官  The Untouched Inquisitor
 ------------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_untouched_inquisition_small.jpg
-
++-------------------------------------------------------------+
+| |The Untouched Inquisitor|                                  |
 +----------+--------------------------------------------------+
 | 血量     | 1000                                             |
 +----------+--------------------------------------------------+
@@ -361,8 +363,8 @@ Boss
 暗杀者马尔  Murdiella Mal
 ---------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/murdiella_mal_small.jpg
-
++------------------------------------------------------------------+
+| |Murdiella Mal|                                                  |
 +----------+-------------------------------------------------------+
 | 血量     | 2500                                                  |
 +----------+-------------------------------------------------------+
@@ -390,8 +392,8 @@ Boss
 浪人凯恩  Ronin Cran
 ----------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ronin_cran_small.jpg
-
++-------------------------------------------------------------+
+| |Ronin Cran|                                                |
 +----------+--------------------------------------------------+
 | 血量     | 2500                                             |
 +----------+--------------------------------------------------+
@@ -419,8 +421,8 @@ Boss
 无血皇子  The Bloodless Prince
 -------------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_bloodless_prince_small.jpg
-
++-------------------------------------------------------------+
+| |The Bloodless Prince|                                      |
 +----------+--------------------------------------------------+
 | 血量     | 3500                                             |
 +----------+--------------------------------------------------+
@@ -448,8 +450,8 @@ Boss
 枯竭的王  The Dried King
 --------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_dried_king_small.jpg
-
++-------------------------------------------------------------+
+| |The Dried King|                                            |
 +----------+--------------------------------------------------+
 | 血量     | 3000                                             |
 +----------+--------------------------------------------------+
@@ -477,8 +479,8 @@ Boss
 贪  The Coveted
 ----------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_coveted_small.jpg
-
++------------------------------------------------------------------+
+| |The Coveted|                                                    |
 +----------+-------------------------------------------------------+
 | 血量     | 3000                                                  |
 +----------+-------------------------------------------------------+
@@ -506,8 +508,8 @@ Boss
 残暴的卡斯鸠  Carsejaw the Cruel
 ------------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/carsejaw_the_cruel_small.jpg
-
++------------------------------------------------------------------+
+| |Carsejaw the Cruel|                                             |
 +----------+-------------------------------------------------------+
 | 血量     | 1250                                                  |
 +----------+-------------------------------------------------------+
@@ -535,8 +537,8 @@ Boss
 湖之女巫  The Witch of the Lake
 --------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_witch_of_the_lake_small.jpg
-
++------------------------------------------------------------------+
+| |The Witch of the Lake|                                          |
 +----------+-------------------------------------------------------+
 | 血量     | 2000                                                  |
 +----------+-------------------------------------------------------+
@@ -564,7 +566,6 @@ Boss
 无皮者和创生者
 -------------------------------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_unskinned_small.jpg
 
 无皮者 (The Unskinned) 是创生者 (The Architect) Kaira 的保镖与最高杰作; 你必须同时打倒这两个 Boss。
 
@@ -621,9 +622,9 @@ Boss
 +----------+-------------------------------------------------------+
 
 克拉肯巨龙斯考兹  Kraekan Dragon Skourzh
-
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/kraekan_dragon_skourzh_small.jpg
-
+-----------------------------------------
++------------------------------------------------------------------+
+| |Kraekan Dragon Skourzh|                                         |
 +----------+-------------------------------------------------------+
 | 血量     | 2500                                                  |
 +----------+-------------------------------------------------------+
@@ -650,9 +651,9 @@ Boss
 
 被遗忘的「三圣」
 -----------------------------
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_forgotten_king_small.jpg
 
-他们就是 Askaria 国教三圣教所崇拜的三圣 **君王**、**骑士**与**判官**。是他们领导着 Askaria 以三圣教义为轴，越发积极甚至疯狂地喊起大统一口号，并向周边地区发动侵略。最终在这冰冷的墓穴中神性全失，堕为亡灵，全凭武器的力量支撑着活动。
+
+他们就是 Askaria 国教三圣教所崇拜的三圣 **君王**、**骑士** 与 **判官**。是他们领导着 Askaria 以三圣教义为轴，越发积极甚至疯狂地喊起大统一口号，并向周边地区发动侵略。最终在这冰冷的墓穴中神性全失，堕为亡灵，全凭武器的力量支撑着活动。
 
 被遗忘的君王 The Forgotten King
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -710,6 +711,7 @@ Boss
 
 被遗忘的判官  The Forgotten Judge
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 +----------+-------------------------------------------------------+
 | 血量     | 1200                                                  |
 +----------+-------------------------------------------------------+
@@ -737,8 +739,8 @@ Boss
 无名之神  The Nameless God
 ---------------------------
 
-.. image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/the_nameless_god_small.jpg
-
++------------------------------------------------------------------+
+| |The Nameless God|                                               |
 +----------+-------------------------------------------------------+
 | 血量     | 2000                                                  |
 +----------+-------------------------------------------------------+
@@ -763,7 +765,27 @@ Boss
 |          | 无名之神的遗灰 (The Nameless God's Ashes)             |
 +----------+-------------------------------------------------------+
 
-怪物
-=====
-
-[坑有点深,慢慢填_(:з」∠)_]
+.. Boss image
+.. |Unspeakable Deep| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/Unspeakable-Deep.jpg
+.. |The Sodden Knight| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Sodden-Knight.jpg
+.. |The Queen of Smiles| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Queen-of-Smiles.jpg
+.. |The Mad Alchemist| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Mad-Alchemist.jpg
+.. |Kraekan Cyclops| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/Kraekan-Cyclops.jpg
+.. |The False Jester| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-False-Jester.jpg
+.. |Kraekan Wyrm| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/Kraekan-Wyrm.jpg
+.. |The Tree of Men| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Tree-of-Men.jpg
+.. |The Disemboweled Husk| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Disemboweled-Husk.jpg
+.. |That Stench Most Foul| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/That-Stench-Most-Foul.jpg
+.. |The Third Lamb| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Third-Lamb.jpg
+.. |The Untouched Inquisitor| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Untouched-Inquisitor.jpg
+.. |Murdiella Mal| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/Murdiella-Mal.jpg
+.. |Ronin Cran| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/Ronin-Cran.jpg
+.. |The Bloodless Prince| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Bloodless-Prince.jpg
+.. |The Dried King| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Dried-King.jpg
+.. |The Coveted| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Coveted.jpg
+.. |Carsejaw the Cruel| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/Carsejaw-the-Cruel.jpg
+.. |The Witch of the Lake| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Witch-of-the-Lake.jpg
+.. |The Unskinned| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Unskinned.jpg
+.. |Kraekan Dragon Skourzh| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/Kraekan-Dragon-Skourzh.jpg
+.. |The Forgotten King| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Forgotten-King.jpg
+.. |The Nameless God| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/master/image/The-Nameless-God.jpg
