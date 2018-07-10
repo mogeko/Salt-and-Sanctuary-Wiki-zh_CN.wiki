@@ -27,7 +27,7 @@
 - [无皮者与创生者](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss-%E5%9B%BE%E9%89%B4#%E6%97%A0%E7%9A%AE%E8%80%85%E5%92%8C%E5%88%9B%E7%94%9F%E8%80%85)
   - [无皮者](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss-%E5%9B%BE%E9%89%B4#%E6%97%A0%E7%9A%AE%E8%80%85-the-unskinned)
   - [创生者](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss-%E5%9B%BE%E9%89%B4#%E5%88%9B%E7%94%9F%E8%80%85-the-architect)
-- [克拉肯巨龙斯考兹 Kraekan Dragon Skourzh](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss-%E5%9B%BE%E9%89%B4#%E5%85%8B%E6%8B%89%E8%82%AF%E5%B7%A8%E9%BE%99%E6%96%AF%E8%80%83%E5%85%B9--kraekan-dragon-skourzh)
+- [克拉肯巨龙斯考兹](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss-%E5%9B%BE%E9%89%B4#%E5%85%8B%E6%8B%89%E8%82%AF%E5%B7%A8%E9%BE%99%E6%96%AF%E8%80%83%E5%85%B9--kraekan-dragon-skourzh)
 - [被遗忘的「三圣」](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss-%E5%9B%BE%E9%89%B4#%E8%A2%AB%E9%81%97%E5%BF%98%E7%9A%84%E4%B8%89%E5%9C%A3)
   - [被遗忘的君王](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss-%E5%9B%BE%E9%89%B4#%E8%A2%AB%E9%81%97%E5%BF%98%E7%9A%84%E5%90%9B%E7%8E%8B-the-forgotten-king)
   - [被遗忘的骑士](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss-%E5%9B%BE%E9%89%B4#%E8%A2%AB%E9%81%97%E5%BF%98%E7%9A%84%E9%AA%91%E5%A3%AB-the-forgotten-knight)
