@@ -42,6 +42,6 @@
   - [被遗忘的君王](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/Boss#%E8%A2%AB%E9%81%97%E5%BF%98%E7%9A%84%E5%90%9B%E7%8E%8B-the-forgotten-king)
   - [被遗忘的骑士](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/Boss#%E8%A2%AB%E9%81%97%E5%BF%98%E7%9A%84%E9%AA%91%E5%A3%AB-the-forgotten-knight)
   - [被遗忘的判官](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/Boss#%E8%A2%AB%E9%81%97%E5%BF%98%E7%9A%84%E5%88%A4%E5%AE%98--the-forgotten-judge)
-- [无名之神](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/Boss#%E6%97%A0%E5%90%8D%E4%B9%8B%E7%A5%9E--the-nameless-go)
+- [无名之神](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/Boss#%E6%97%A0%E5%90%8D%E4%B9%8B%E7%A5%9E--the-nameless-god)
 
 # 怪物
