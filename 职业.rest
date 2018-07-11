@@ -26,6 +26,10 @@
 .. |Knight_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_gloves.png
 .. |Knight_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_boots.png
 
+标准的物理近战，默认武器是剑，包括直剑和大剑。技能起始点在中央，**可以轻松掌握大多类型的作战武器**。总体来说专注 **力量** 或者 **力敏双修** 都可以。缺点是技能起始点离左右的 **魔法** 和 **祷言** 都很远，**想学法术的话要绕不少路**。
+
+**初始装备都很重，全穿的话影响翻滚**。
+
 
 法师 Mage
 -------------
@@ -49,6 +53,8 @@
 .. |Mage_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage_gloves.png
 .. |Mage_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage_boots.png
 .. |Mage_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_mag_balance.png
+
+魔法开局用的角色，最高的起始 **Magic** (虽然这游戏起始属性差别不算大)。由于技能起始靠左，所以 **基本不要想着去学高级武器或者盔甲技能了**，点1级弓足矣，最多再选一种1级近战武器。**很早就能学会火和电两种元素魔法**，足以对付绝大多敌人。**用不了好盾牌，对翻滚要求会很高**，推荐熟悉游戏后再选用。
 
 
 圣骑士 Paladin
@@ -74,6 +80,8 @@
 .. |Paladin_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_boots.png
 .. |Paladin_7| image:: http://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_hp.png
 
+就起始能力而言和骑士差不多，只不过斩击系的剑换成了打击系的锤。但是由于 **技能起始靠右一些，学祷言更轻松**。出生带的戒指虽然效果甚微，在弹尽粮绝时也是救命稻草。综上也是 **对新手比较友善的职业**。需要注意的是，**骑士和圣骑士初始装备都很重，全穿的话影响翻滚**。
+
 
 盗贼 Thief
 --------------
@@ -97,6 +105,8 @@
 .. |Thief_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_gloves.png
 .. |Thief_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_boots.png
 
+**定位是敏捷型近战，不过想走力量路线的话代价也不大**，看自己喜好。盗贼 **起始装备比较渣**，匕首攻击力和范围都很可怜，小木盾根本防不了什么攻击。推荐赶紧换把长枪玩一击脱离。
+
 
 厨师 Chef
 -----------------
@@ -117,6 +127,8 @@
 .. |Chef_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_helm.png
 .. |Chef_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_armor.png
 .. |Chef_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_boots.png
+
+**应该是开局最难的职业**，装备很差还没盾。优势是 **升级时可以随意选择自己的发展方向**，属于自由度很高的角色。
 
 
 牧师 Cleric
@@ -142,6 +154,10 @@
 .. |Cleric_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_mp_moat.png
 .. |Cleric_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/heal.png
 
+我个人觉得牧师和圣骑士的开局选择差不了很多，只不过一个自带轻甲一个自带重甲技能，但是你把牧师练成暴力近战也是没问题的。祷言法术大多是增益辅助型，所以牧师不太可能只靠法术吃饭。
+
+**Mend** 这个祷言很实用。**平时掉血多了以后血条上限也会下降，用这个祷言可以恢复血条上限。**
+
 
 贫民 Pauper
 --------------
@@ -164,6 +180,8 @@
 .. |Pauper_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/tunic_armor.png
 .. |Pauper_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/rags_gloves.png
 .. |Pauper_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/tunic_boots.png
+
+也是很惨的开局，有个盾所以多少比厨师好那么点，另外 **叉子的距离也不错**。
 
 
 猎人 Hunter
@@ -188,6 +206,8 @@
 .. |Hunter_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter_armor.png
 .. |Hunter_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter_gloves.png
 .. |Hunter_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter_boots.png
+
+几乎是 **纯敏捷路线**，学魔法也有点浪费。**起始装备适用于远距离作战**，多加加耐力吧。
 
 
 出生礼物选择
