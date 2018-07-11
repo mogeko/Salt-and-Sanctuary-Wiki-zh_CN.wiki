@@ -53,3 +53,7 @@
 - [无名之神](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/Boss#%E6%97%A0%E5%90%8D%E4%B9%8B%E7%A5%9E--the-nameless-god)
 
 ### **怪物**
+
+### [**参考资料**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99)
+
+### [**外部链接**]()
