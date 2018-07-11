@@ -4,6 +4,7 @@
 
 除了厨师和贫民外，其他职业起始都会自带一些技能。
 
+
 骑士 Knight
 ----------------
 +--------------------+----------------+------------------------------+----------------------------+
@@ -24,7 +25,6 @@
 .. |Knight_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_armor.png
 .. |Knight_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_gloves.png
 .. |Knight_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_boots.png
-
 
 
 法师 Mage
@@ -49,6 +49,7 @@
 .. |Mage_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage_gloves.png
 .. |Mage_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage_boots.png
 .. |Mage_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_mag_balance.png
+
 
 圣骑士 Paladin
 ------------------
@@ -95,3 +96,24 @@
 .. |Thief_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_armor.png
 .. |Thief_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_gloves.png
 .. |Thief_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_boots.png
+
+
+厨师 Chef
+-----------------
++--------------------+----------------+-----------------------------------------------------------+
+| |Chef|             | 起始技能       | 无                                                        |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    | 起始属性       | STR      | 5      | END      | 5      | DEX      | 5      |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    |                | WIL      | 5      | MAG      | 5      | WIS      | 5      |
++--------------------+----------------+----------+--------+----------+--------+----------+--------+
+|                                             起始装备                                            |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+| |Chef_1|    | |Chef_2|    | |Chef_3|    | |Chef_4|    |             |             |             |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+
+.. |Chef| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef.jpg
+.. |Chef_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mace_pot.png
+.. |Chef_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_helm.png
+.. |Chef_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_armor.png
+.. |Chef_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_armor.png
