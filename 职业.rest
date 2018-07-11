@@ -116,4 +116,4 @@
 .. |Chef_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mace_pot.png
 .. |Chef_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_helm.png
 .. |Chef_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_armor.png
-.. |Chef_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_armor.png
+.. |Chef_4| https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_boots.png
