@@ -72,3 +72,26 @@
 .. |Paladin_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_gloves.png
 .. |Paladin_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_boots.png
 .. |Paladin_7| image:: http://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_hp.png
+
+
+盗贼 Thief
+--------------
++--------------------+----------------+-----------------------------------------------------------+
+| |Thief|            | 起始技能       | Lv1 Assassin                                              |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    | 起始属性       | STR      | 5      | END      | 5      | DEX      | 5      |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    |                | WIL      | 6      | MAG      | 5      | WIS      | 5      |
++--------------------+----------------+----------+--------+----------+--------+----------+--------+
+|                                             起始装备                                            |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+| |Thief_1|   | |Thief_2|   | |Thief_3|   | |Thief_4|   | |Thief_5|   | |Thief_6|   |             |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+
+.. |Thief| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief.jpg
+.. |Thief_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/dagger.png
+.. |Thief_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shield_wood.png
+.. |Thief_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_helm.png
+.. |Thief_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_armor.png
+.. |Thief_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_gloves.png
+.. |Thief_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_boots.png
