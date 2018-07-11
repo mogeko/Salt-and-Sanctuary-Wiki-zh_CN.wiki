@@ -1,3 +1,4 @@
+# 参考资料
 - pgain2004 [[长文]被海水咸死之后：Salt and Sanctuary流程Lore简述](https://www.saraba1st.com/2b/forum.php?mod=viewthread&tid=1500150)
 - 马路死 [盐和避难所全怪物一览表](https://tieba.baidu.com/p/4589810241)
 - 黑月_彼岸 [【Salt and Sanctuary】图文百科2.0](https://tieba.baidu.com/p/5246371765)
