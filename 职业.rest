@@ -117,3 +117,27 @@
 .. |Chef_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_helm.png
 .. |Chef_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_armor.png
 .. |Chef_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_boots.png
+
+
+牧师 Cleric
+------------
++--------------------+----------------+------------------------------+----------------------------+
+| |Cleric|           | 起始技能       | Lv1 Light Armor              |  Lv1 Cleric                |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    | 起始属性       | STR      | 5      | END      | 6      | DEX      | 5      |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    |                | WIL      | 5      | MAG      | 5      | WIS      | 6      |
++--------------------+----------------+----------+--------+----------+--------+----------+--------+
+|                                             起始装备                                            |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+| |Cleric_1|  | |Cleric_2|  | |Cleric_3|  | |Cleric_4|  | |Cleric_5|  | |Cleric_6|  | |Cleric_7|  |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+
+.. |Cleric| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/cleric.jpg
+.. |Cleric_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/dagger.png
+.. |Cleric_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shield_cleric.png
+.. |Cleric_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mace_flanged.png
+.. |Cleric_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/cleric_armor.png
+.. |Cleric_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/cleric_boots.png
+.. |Cleric_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_mp_moat.png
+.. |Cleric_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/heal.png
