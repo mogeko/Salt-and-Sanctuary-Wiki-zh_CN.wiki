@@ -188,3 +188,10 @@
 .. |Hunter_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter_armor.png
 .. |Hunter_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter_gloves.png
 .. |Hunter_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter_boots.png
+
+
+出生礼物选择
+--------------
+值得选的有这几个：**Amber Idol**、**Crystal Sphere** 和 **Grasping Ring**。
+
+**Amber Idol** 是进化武器很常用到的材料，而且在初期比较难获得。如果对游戏流程已经有一定心得，想快速获取想要的武器的话，拿这个是很合适的。  **Crystal Sphere** 可以把圣所洗成你当前的誓约，誓约不同的话会没法使用一些功能。这个对新手稍微有些用吧，不过不是很推荐。最后一个 **戒指 (Grasping Ring)** 提高获取的盐量 (目测10%，而且可以和贡品效果叠加)，无论对新手老手都很有用。  
