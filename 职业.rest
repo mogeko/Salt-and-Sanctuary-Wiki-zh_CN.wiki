@@ -141,3 +141,26 @@
 .. |Cleric_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/cleric_boots.png
 .. |Cleric_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_mp_moat.png
 .. |Cleric_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/heal.png
+
+
+贫民 Pauper
+--------------
++--------------------+----------------+------------------------------+----------------------------+
+| |Pauper|           | 起始技能       | 无                                                        |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    | 起始属性       | STR      | 5      | END      | 5      | DEX      | 5      |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    |                | WIL      | 5      | MAG      | 5      | WIS      | 5      |
++--------------------+----------------+----------+--------+----------+--------+----------+--------+
+|                                             起始装备                                            |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+| |Pauper_1|  | |Pauper_2|  | |Pauper_3|  | |Pauper_4|  | |Pauper_5|  | |Pauper_6|  |             |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+
+.. |Pauper| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/pauper.jpg
+.. |Pauper_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/axe.png
+.. |Pauper_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/spear_pitchfork.png
+.. |Pauper_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shield_wood.png
+.. |Pauper_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/tunic_armor.png
+.. |Pauper_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/rags_gloves.png
+.. |Pauper_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/tunic_boots.png
