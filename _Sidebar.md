@@ -13,7 +13,6 @@
 - [牧师](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E8%81%8C%E4%B8%9A#%E7%89%A7%E5%B8%88-cleric)
 - [贫民](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E8%81%8C%E4%B8%9A#%E8%B4%AB%E6%B0%91-pauper)
 - [猎人](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E8%81%8C%E4%B8%9A#%E7%8C%8E%E4%BA%BA-hunter)
-- [出身礼物](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E8%81%8C%E4%B8%9A#%E5%87%BA%E7%94%9F%E7%A4%BC%E7%89%A9%E9%80%89%E6%8B%A9)
 
 ### [**宗教**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99)
 - [三贤教](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E4%B8%89%E8%B4%A4%E6%95%99--the-three)
