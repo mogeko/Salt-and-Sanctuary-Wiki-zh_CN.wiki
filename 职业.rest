@@ -1,0 +1,74 @@
+创建角色时有 **骑士**、**法师**、**圣骑士**、**盗贼**、 **厨师**、**牧师**、**贫民** 和 **猎人** 八种职业选择。
+
+职业只影响你开局时的基本能力，理论上所有职业成长到最后都是一模一样的。
+
+除了厨师和贫民外，其他职业起始都会自带一些技能。
+
+骑士 Knight
+----------------
++--------------------+----------------+------------------------------+----------------------------+
+| |Knight|           | 起始技能       | Lv1 Swordfighter             |  Lv1 Heavy Armor           |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    | 起始属性       | STR      | 6      | END      | 6      | DEX      | 5      |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    |                | WIL      | 5      | MAG      | 5      | WIS      | 5      |
++--------------------+----------------+----------+--------+----------+--------+----------+--------+
+|                                             起始装备                                            |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+| |Knight_1|  | |Knight_2|  | |Knight_3|  | |Knight_4|  | |Knight_5|  |             |             |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+
+.. |Knight| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/knight2.jpg
+.. |Knight_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/sword.png
+.. |Knight_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shield_banner.png
+.. |Knight_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_armor.png
+.. |Knight_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_gloves.png
+.. |Knight_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_boots.png
+
+
+
+法师 Mage
+-------------
++--------------------+----------------+------------------------------+----------------------------+
+| |Mage|             | 起始技能       | Lv1 Magic User               |  Lv1 Magus                 |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    | 起始属性       | STR      | 5      | END      | 5      | DEX      | 5      |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    |                | WIL      | 5      | MAG      | 7      | WIS      | 5      |
++--------------------+----------------+----------+--------+----------+--------+----------+--------+
+|                                             起始装备                                            |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+| |Mage_1|    | |Mage_2|    | |Mage_3|    | |Mage_4|    | |Mage_5|    | |Mage_6|    | |Mage_7|    |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+
+.. |Mage| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage.jpg
+.. |Mage_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shortsword.png
+.. |Mage_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/wand_wood.png
+.. |Mage_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/fire.png
+.. |Mage_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage_armor.png
+.. |Mage_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage_gloves.png
+.. |Mage_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage_boots.png
+.. |Mage_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_mag_balance.png
+
+圣骑士 Paladin
+------------------
++--------------------+----------------+------------------------------+----------------------------+
+| |Paladin|          | 起始技能       | Lv1 Heavy Armor              |  Lv1 Berzeker              |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    | 起始属性       | STR      | 6      | END      | 6      | DEX      | 5      |
++                    +----------------+----------+--------+----------+--------+----------+--------+
+|                    |                | WIL      | 5      | MAG      | 6      | WIS      | 5      |
++--------------------+----------------+----------+--------+----------+--------+----------+--------+
+|                                             起始装备                                            |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+| |Paladin_1| | |Paladin_2| | |Paladin_3| | |Paladin_4| | |Paladin_5| | |Paladin_6| | |Paladin_7| |
++-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+
+.. |Paladin| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin.jpg
+.. |Paladin_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mace.png
+.. |Paladin_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shield_paladin.png
+.. |Paladin_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_helm.png
+.. |Paladin_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_armor.png
+.. |Paladin_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_gloves.png
+.. |Paladin_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_boots.png
+.. |Paladin_7| image:: http://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_hp.png
