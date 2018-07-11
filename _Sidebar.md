@@ -56,4 +56,4 @@
 
 ### [**参考资料**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99)
 
-### [**外部链接**]()
+### [**外部链接**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%A4%96%E9%83%A8%E9%93%BE%E6%8E%A5)
