@@ -19,12 +19,12 @@
 | |Knight_1|  | |Knight_2|  | |Knight_3|  | |Knight_4|  | |Knight_5|  |             |             |
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
-.. |Knight| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/knight2.jpg
-.. |Knight_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/sword.png
-.. |Knight_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shield_banner.png
-.. |Knight_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_armor.png
-.. |Knight_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_gloves.png
-.. |Knight_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/stag_boots.png
+.. |Knight| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Knight/knight.jpg
+.. |Knight_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Knight/sword.png
+.. |Knight_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Knight/shield_banner.png
+.. |Knight_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Knight/stag_armor.png
+.. |Knight_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Knight/stag_gloves.png
+.. |Knight_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Knight/stag_boots.png
 
 标准的物理近战，默认武器是剑，包括直剑和大剑。技能起始点在中央，**可以轻松掌握大多类型的作战武器**。总体来说专注 **力量** 或者 **力敏双修** 都可以。缺点是技能起始点离左右的 **魔法** 和 **祷言** 都很远，**想学法术的话要绕不少路**。
 
@@ -45,14 +45,14 @@
 | |Mage_1|    | |Mage_2|    | |Mage_3|    | |Mage_4|    | |Mage_5|    | |Mage_6|    | |Mage_7|    |
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
-.. |Mage| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage.jpg
-.. |Mage_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shortsword.png
-.. |Mage_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/wand_wood.png
-.. |Mage_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/fire.png
-.. |Mage_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage_armor.png
-.. |Mage_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage_gloves.png
-.. |Mage_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mage_boots.png
-.. |Mage_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_mag_balance.png
+.. |Mage| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/mage.jpg
+.. |Mage_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/shortsword.png
+.. |Mage_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/wand_wood.png
+.. |Mage_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/fire.png
+.. |Mage_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/mage_armor.png
+.. |Mage_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/mage_gloves.png
+.. |Mage_6| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/mage_boots.png
+.. |Mage_7| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/ring_mag_balance.png
 
 魔法开局用的角色，最高的起始 **Magic** (虽然这游戏起始属性差别不算大)。由于技能起始靠左，所以 **基本不要想着去学高级武器或者盔甲技能了**，点1级弓足矣，最多再选一种1级近战武器。**很早就能学会火和电两种元素魔法**，足以对付绝大多敌人。**用不了好盾牌，对翻滚要求会很高**，推荐熟悉游戏后再选用。
 
@@ -71,13 +71,13 @@
 | |Paladin_1| | |Paladin_2| | |Paladin_3| | |Paladin_4| | |Paladin_5| | |Paladin_6| | |Paladin_7| |
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
-.. |Paladin| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin.jpg
-.. |Paladin_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mace.png
-.. |Paladin_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shield_paladin.png
-.. |Paladin_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_helm.png
-.. |Paladin_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_armor.png
-.. |Paladin_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_gloves.png
-.. |Paladin_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/paladin_boots.png
+.. |Paladin| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/paladin.jpg
+.. |Paladin_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/mace.png
+.. |Paladin_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/shield_paladin.png
+.. |Paladin_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/paladin_helm.png
+.. |Paladin_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/paladin_armor.png
+.. |Paladin_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/paladin_gloves.png
+.. |Paladin_6| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/paladin_boots.png
 .. |Paladin_7| image:: http://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_hp.png
 
 就起始能力而言和骑士差不多，只不过斩击系的剑换成了打击系的锤。但是由于 **技能起始靠右一些，学祷言更轻松**。出生带的戒指虽然效果甚微，在弹尽粮绝时也是救命稻草。综上也是 **对新手比较友善的职业**。需要注意的是，**骑士和圣骑士初始装备都很重，全穿的话影响翻滚**。
@@ -97,13 +97,13 @@
 | |Thief_1|   | |Thief_2|   | |Thief_3|   | |Thief_4|   | |Thief_5|   | |Thief_6|   |             |
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
-.. |Thief| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief.jpg
-.. |Thief_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/dagger.png
-.. |Thief_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shield_wood.png
-.. |Thief_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_helm.png
-.. |Thief_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_armor.png
-.. |Thief_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_gloves.png
-.. |Thief_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/thief_boots.png
+.. |Thief| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/thief.jpg
+.. |Thief_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/dagger.png
+.. |Thief_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/shield_wood.png
+.. |Thief_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/thief_helm.png
+.. |Thief_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/thief_armor.png
+.. |Thief_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/thief_gloves.png
+.. |Thief_6| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/thief_boots.png
 
 **定位是敏捷型近战，不过想走力量路线的话代价也不大**，看自己喜好。盗贼 **起始装备比较渣**，匕首攻击力和范围都很可怜，小木盾根本防不了什么攻击。推荐赶紧换把长枪玩一击脱离。
 
@@ -122,11 +122,11 @@
 | |Chef_1|    | |Chef_2|    | |Chef_3|    | |Chef_4|    |             |             |             |
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
-.. |Chef| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef.jpg
-.. |Chef_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mace_pot.png
-.. |Chef_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_helm.png
-.. |Chef_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_armor.png
-.. |Chef_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/chef_boots.png
+.. |Chef| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Chef/chef.jpg
+.. |Chef_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Chef/mace_pot.png
+.. |Chef_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Chef/chef_helm.png
+.. |Chef_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Chef/chef_armor.png
+.. |Chef_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Chef/chef_boots.png
 
 **应该是开局最难的职业**，装备很差还没盾。优势是 **升级时可以随意选择自己的发展方向**，属于自由度很高的角色。
 
@@ -145,14 +145,14 @@
 | |Cleric_1|  | |Cleric_2|  | |Cleric_3|  | |Cleric_4|  | |Cleric_5|  | |Cleric_6|  | |Cleric_7|  |
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
-.. |Cleric| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/cleric.jpg
-.. |Cleric_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/dagger.png
-.. |Cleric_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shield_cleric.png
-.. |Cleric_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/mace_flanged.png
-.. |Cleric_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/cleric_armor.png
-.. |Cleric_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/cleric_boots.png
-.. |Cleric_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_mp_moat.png
-.. |Cleric_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/heal.png
+.. |Cleric| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/cleric.jpg
+.. |Cleric_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/dagger.png
+.. |Cleric_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/shield_cleric.png
+.. |Cleric_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/mace_flanged.png
+.. |Cleric_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/cleric_armor.png
+.. |Cleric_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/cleric_boots.png
+.. |Cleric_6| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/ring_mp_moat.png
+.. |Cleric_7| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/heal.png
 
 我个人觉得牧师和圣骑士的开局选择差不了很多，只不过一个自带轻甲一个自带重甲技能，但是你把牧师练成暴力近战也是没问题的。祷言法术大多是增益辅助型，所以牧师不太可能只靠法术吃饭。
 
@@ -173,13 +173,13 @@
 | |Pauper_1|  | |Pauper_2|  | |Pauper_3|  | |Pauper_4|  | |Pauper_5|  | |Pauper_6|  |             |
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
-.. |Pauper| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/pauper.jpg
-.. |Pauper_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/axe.png
-.. |Pauper_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/spear_pitchfork.png
-.. |Pauper_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shield_wood.png
-.. |Pauper_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/tunic_armor.png
-.. |Pauper_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/rags_gloves.png
-.. |Pauper_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/tunic_boots.png
+.. |Pauper| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/pauper.jpg
+.. |Pauper_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/axe.png
+.. |Pauper_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/spear_pitchfork.png
+.. |Pauper_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/shield_wood.png
+.. |Pauper_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/tunic_armor.png
+.. |Pauper_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/rags_gloves.png
+.. |Pauper_6| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/tunic_boots.png
 
 也是很惨的开局，有个盾所以多少比厨师好那么点，另外 **叉子的距离也不错**。
 
@@ -198,14 +198,14 @@
 | |Hunter_1|  | |Hunter_2|  | |Hunter_3|  | |Hunter_4|  | |Hunter_5|  | |Hunter_6|  | |Hunter_7|  |
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
-.. |Hunter| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter.jpg
-.. |Hunter_1| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/whip.png
-.. |Hunter_2| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/crossbow.png
-.. |Hunter_3| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/shortsword.png
-.. |Hunter_4| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter_helm.png
-.. |Hunter_5| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter_armor.png
-.. |Hunter_6| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter_gloves.png
-.. |Hunter_7| image:: https://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/hunter_boots.png
+.. |Hunter| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/hunter.jpg
+.. |Hunter_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/whip.png
+.. |Hunter_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/crossbow.png
+.. |Hunter_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/shortsword.png
+.. |Hunter_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/hunter_helm.png
+.. |Hunter_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/hunter_armor.png
+.. |Hunter_6| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/hunter_gloves.png
+.. |Hunter_7| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/hunter_boots.png
 
 几乎是 **纯敏捷路线**，学魔法也有点浪费。**起始装备适用于远距离作战**，多加加耐力吧。
 
