@@ -770,26 +770,26 @@
 +----------+-------------------------------------------------------+
 
 .. Boss image
-.. |Unspeakable Deep| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/Unspeakable-Deep.jpg
-.. |The Sodden Knight| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Sodden-Knight.jpg
-.. |The Queen of Smiles| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Queen-of-Smiles.jpg
-.. |The Mad Alchemist| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Mad-Alchemist.jpg
-.. |Kraekan Cyclops| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/Kraekan-Cyclops.jpg
-.. |The False Jester| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-False-Jester.jpg
-.. |Kraekan Wyrm| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/Kraekan-Wyrm.jpg
-.. |The Tree of Men| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Tree-of-Men.jpg
-.. |The Disemboweled Husk| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Disemboweled-Husk.jpg
-.. |That Stench Most Foul| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/That-Stench-Most-Foul.jpg
-.. |The Third Lamb| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Third-Lamb.jpg
-.. |The Untouched Inquisitor| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Untouched-Inquisitor.jpg
-.. |Murdiella Mal| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/Murdiella-Mal.jpg
-.. |Ronin Cran| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/Ronin-Cran.jpg
-.. |The Bloodless Prince| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Bloodless-Prince.jpg
-.. |The Dried King| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Dried-King.jpg
-.. |The Coveted| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Coveted.jpg
-.. |Carsejaw the Cruel| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/Carsejaw-the-Cruel.jpg
-.. |The Witch of the Lake| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Witch-of-the-Lake.jpg
-.. |The Unskinned| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Unskinned.jpg
-.. |Kraekan Dragon Skourzh| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/Kraekan-Dragon-Skourzh.jpg
-.. |The Forgotten King| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Forgotten-King.jpg
-.. |The Nameless God| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Boss/image/The-Nameless-God.jpg
+.. |Unspeakable Deep| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/Unspeakable-Deep.jpg?raw=true
+.. |The Sodden Knight| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Sodden-Knight.jpg?raw=true
+.. |The Queen of Smiles| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Queen-of-Smiles.jpg?raw=true
+.. |The Mad Alchemist| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Mad-Alchemist.jpg?raw=true
+.. |Kraekan Cyclops| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/Kraekan-Cyclops.jpg?raw=true
+.. |The False Jester| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-False-Jester.jpg?raw=true
+.. |Kraekan Wyrm| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/Kraekan-Wyrm.jpg?raw=true
+.. |The Tree of Men| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Tree-of-Men.jpg?raw=true
+.. |The Disemboweled Husk| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Disemboweled-Husk.jpg?raw=true
+.. |That Stench Most Foul| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/That-Stench-Most-Foul.jpg?raw=true
+.. |The Third Lamb| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Third-Lamb.jpg?raw=true
+.. |The Untouched Inquisitor| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Untouched-Inquisitor.jpg?raw=true
+.. |Murdiella Mal| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/Murdiella-Mal.jpg?raw=true
+.. |Ronin Cran| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/Ronin-Cran.jpg?raw=true
+.. |The Bloodless Prince| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Bloodless-Prince.jpg?raw=true
+.. |The Dried King| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Dried-King.jpg?raw=true
+.. |The Coveted| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Coveted.jpg?raw=true
+.. |Carsejaw the Cruel| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/Carsejaw-the-Cruel.jpg?raw=true
+.. |The Witch of the Lake| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Witch-of-the-Lake.jpg?raw=true
+.. |The Unskinned| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Unskinned.jpg?raw=true
+.. |Kraekan Dragon Skourzh| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/Kraekan-Dragon-Skourzh.jpg?raw=true
+.. |The Forgotten King| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Forgotten-King.jpg?raw=true
+.. |The Nameless God| image:: https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Enemy/Boss/image/The-Nameless-God.jpg?raw=true
