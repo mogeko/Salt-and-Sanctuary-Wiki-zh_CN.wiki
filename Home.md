@@ -7,13 +7,13 @@
 
 玩家将扮演和亲使团中的一员，乘船将公主远嫁他国，迎来和平。
 
-![Background](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Basic/Home/image/home_1.png?raw=true)
+![Background](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Basic/Home/image/home_1.png)
 
 但是，在或明或暗的众多意志干预下，这趟旅途注定不顺。
 
 当主角听到喊杀声时，攻船的海盗已经打进底舱，护卫和水手几乎全灭。
 
-![Background](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Basic/Home/image/home_2.jpg?raw=true)
+![Background](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/blob/master/Basic/Home/image/home_2.jpg)
 
 好不容易清理舱内敌人，来到甲板，却发现灾祸远未结束——船只正受到[「难以名状的幽邃」(Unspeakable Deep)](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh/wiki/%E6%80%AA%E7%89%A9-&-Boss#%E9%9A%BE%E4%BB%A5%E5%90%8D%E7%8A%B6%E7%9A%84%E5%B9%BD%E9%82%83--unspeakable-deep)，一种「海怪」(Kraekan, 克拉肯) 的袭击。
 
