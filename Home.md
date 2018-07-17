@@ -19,7 +19,7 @@
 
 无论主角如何挣扎，被折腾得千疮百孔的船体最终还是在惊涛骇浪中沉没。(剧情杀)
 
-![Background](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/raw/master/Boss/image/Unspeakable-Deep.jpg)
+![Background](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/raw/master/Enemy/Boss/image/Unspeakable-Deep.jpg)
 
 船队覆灭
 
