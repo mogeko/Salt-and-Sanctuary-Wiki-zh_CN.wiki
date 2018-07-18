@@ -1,10 +1,13 @@
 ### [**基本信息**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki)
+
 - [游戏背景](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki#%E6%B8%B8%E6%88%8F%E8%83%8C%E6%99%AF)
 - [基本操作](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki#%E6%93%8D%E4%BD%9C)
 - [游戏地图](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%9C%B0%E5%9B%BE)
 - [技能树](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E6%8A%80%E8%83%BD%E6%A0%91)
 
+
 ### [**职业**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E8%81%8C%E4%B8%9A)
+
 - [骑士](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E8%81%8C%E4%B8%9A#%E9%AA%91%E5%A3%AB-knight)
 - [法师](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E8%81%8C%E4%B8%9A#%E6%B3%95%E5%B8%88-mage)
 - [圣骑士](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E8%81%8C%E4%B8%9A#%E5%9C%A3%E9%AA%91%E5%A3%AB-paladin)
@@ -15,6 +18,7 @@
 - [猎人](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E8%81%8C%E4%B8%9A#%E7%8C%8E%E4%BA%BA-hunter)
 
 ### [**宗教**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99)
+
 - [三贤教](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E4%B8%89%E8%B4%A4%E6%95%99--the-three)
 - [黛瓦拉之光](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E9%BB%9B%E7%93%A6%E6%8B%89%E4%B9%8B%E5%85%89--devaras-light)
 - [铁教](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E9%93%81%E6%95%99--the-iron-ones)
@@ -22,6 +26,27 @@
 - [焰与苍穹的守护者](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E7%84%B0%E4%B8%8E%E8%8B%8D%E7%A9%B9%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85--the-keepers-of-fire-and-sky)
 - [拜金教](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E6%8B%9C%E9%87%91%E6%95%99--the-house-of-splendor)
 - [背叛教](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%AE%97%E6%95%99#%E8%83%8C%E5%8F%9B%E6%95%99--the-order-of-the-betrayer)
+
+
+### [**物品**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81)
+
+- [武器](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E6%AD%A6%E5%99%A8)
+  - [匕首](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E5%8C%95%E9%A6%96)
+  - [剑 (单手剑)](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E5%89%91-%E5%8D%95%E6%89%8B%E5%89%91)
+  - [锤](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E9%94%A4)
+  - [斧](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E6%96%A7)
+  - [鞭](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E9%9E%AD)
+  - [戟](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E6%88%9F)
+  - [枪](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E6%9E%AA)
+  - [镰](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E9%95%B0)
+  - [巨剑 (双手剑)](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E5%B7%A8%E5%89%91-%E5%8F%8C%E6%89%8B%E5%89%91)
+  - [大锤](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E5%A4%A7%E9%94%A4)
+  - [巨斧](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E5%B7%A8%E6%96%A7)
+  - [弓](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E5%BC%93)
+  - [弩](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E5%BC%A9)
+  - [铳](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E9%93%B3)
+  - [魔杖](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E9%AD%94%E6%9D%96)
+  - [法杖](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E6%B3%95%E6%9D%96)
 
 ### [**Boss**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/Boss)
 - [难以名状的幽邃](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/Boss#%E9%9A%BE%E4%BB%A5%E5%90%8D%E7%8A%B6%E7%9A%84%E5%B9%BD%E9%82%83--unspeakable-deep)
@@ -55,6 +80,9 @@
 
 ### **怪物**
 
+
 ### [**参考资料**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99)
 
+
 ### [**外部链接**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E5%A4%96%E9%83%A8%E9%93%BE%E6%8E%A5)
+
