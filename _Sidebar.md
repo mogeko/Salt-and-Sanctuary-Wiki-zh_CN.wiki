@@ -47,6 +47,9 @@
   - [铳](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E9%93%B3)
   - [魔杖](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E9%AD%94%E6%9D%96)
   - [法杖](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/%E7%89%A9%E5%93%81#%E6%B3%95%E6%9D%96)
+- 防具
+- 法术
+- 消耗品
 
 ### [**Boss**](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/Boss)
 - [难以名状的幽邃](https://github.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/wiki/Boss#%E9%9A%BE%E4%BB%A5%E5%90%8D%E7%8A%B6%E7%9A%84%E5%B9%BD%E9%82%83--unspeakable-deep)
