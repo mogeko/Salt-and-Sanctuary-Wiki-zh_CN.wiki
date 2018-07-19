@@ -20,7 +20,7 @@
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
 .. |Knight| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/knight.jpg
-.. |Knight_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Knight/sword.png
+.. |Knight_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Swords/sword.png
 .. |Knight_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Knight/shield_banner.png
 .. |Knight_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Knight/stag_armor.png
 .. |Knight_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Knight/stag_gloves.png
@@ -46,8 +46,8 @@
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
 .. |Mage| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/mage.jpg
-.. |Mage_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/shortsword.png
-.. |Mage_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/wand_wood.png
+.. |Mage_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Swords/shortsword.png
+.. |Mage_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Wands/wand_wood.png
 .. |Mage_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/fire.png
 .. |Mage_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/mage_armor.png
 .. |Mage_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Mage/mage_gloves.png
@@ -72,13 +72,13 @@
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
 .. |Paladin| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/paladin.jpg
-.. |Paladin_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/mace.png
+.. |Paladin_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Hammers/mace.png
 .. |Paladin_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/shield_paladin.png
 .. |Paladin_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/paladin_helm.png
 .. |Paladin_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/paladin_armor.png
 .. |Paladin_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/paladin_gloves.png
 .. |Paladin_6| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/paladin_boots.png
-.. |Paladin_7| image:: http://saltandsanctuary.wiki.fextralife.com/file/Salt-and-Sanctuary/ring_hp.png
+.. |Paladin_7| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Paladin/ring_hp.png
 
 就起始能力而言和骑士差不多，只不过斩击系的剑换成了打击系的锤。但是由于 **技能起始靠右一些，学祷言更轻松**。出生带的戒指虽然效果甚微，在弹尽粮绝时也是救命稻草。综上也是 **对新手比较友善的职业**。需要注意的是，**骑士和圣骑士初始装备都很重，全穿的话影响翻滚**。
 
@@ -98,7 +98,7 @@
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
 .. |Thief| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/thief.jpg
-.. |Thief_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/dagger.png
+.. |Thief_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Daggers/dagger.png
 .. |Thief_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/shield_wood.png
 .. |Thief_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/thief_helm.png
 .. |Thief_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Thief/thief_armor.png
@@ -123,7 +123,7 @@
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
 .. |Chef| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/chef.jpg
-.. |Chef_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Chef/mace_pot.png
+.. |Chef_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Hammers/mace_pot.png
 .. |Chef_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Chef/chef_helm.png
 .. |Chef_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Chef/chef_armor.png
 .. |Chef_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Chef/chef_boots.png
@@ -146,9 +146,9 @@
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
 .. |Cleric| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/cleric.jpg
-.. |Cleric_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/dagger.png
+.. |Cleric_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Daggers/dagger.png
 .. |Cleric_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/shield_cleric.png
-.. |Cleric_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/mace_flanged.png
+.. |Cleric_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Hammers/mace_flanged.png
 .. |Cleric_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/cleric_armor.png
 .. |Cleric_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/cleric_boots.png
 .. |Cleric_6| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Cleric/ring_mp_moat.png
@@ -174,8 +174,8 @@
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
 .. |Pauper| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/pauper.jpg
-.. |Pauper_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/axe.png
-.. |Pauper_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/spear_pitchfork.png
+.. |Pauper_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Axes/axe.png
+.. |Pauper_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Spears/spear_pitchfork.png
 .. |Pauper_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/shield_wood.png
 .. |Pauper_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/tunic_armor.png
 .. |Pauper_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Pauper/rags_gloves.png
@@ -199,9 +199,9 @@
 +-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
 .. |Hunter| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/hunter.jpg
-.. |Hunter_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/whip.png
-.. |Hunter_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/crossbow.png
-.. |Hunter_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/shortsword.png
+.. |Hunter_1| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Whips/whip.png
+.. |Hunter_2| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Crossbows/crossbow.png
+.. |Hunter_3| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Things/image/Weapons/Swords/shortsword.png
 .. |Hunter_4| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/hunter_helm.png
 .. |Hunter_5| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/hunter_armor.png
 .. |Hunter_6| image:: https://raw.githubusercontent.com/Mogeko/Salt-and-Sanctuary-Wiki-zh_CN/master/Career/image/Hunter/hunter_gloves.png
